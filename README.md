@@ -1,32 +1,52 @@
 # 🍽️ SmartCanteen – Smart Food Ordering Application
 
-A modern and user-friendly canteen application built using React, TypeScript, and Vite.
+A modern digital canteen application built using React, TypeScript, and Vite.
 
-## 📌 Project Overview
+## 🌐 Live Demo
 
-SmartCanteen is a web-based application designed to provide a convenient digital experience for canteen operations. It provides a modern frontend built with reusable React components and a responsive user interface.
+**Live Website:** https://smartcanteen-l9t3.onrender.com
 
-## 🚀 Tech Stack
+**GitHub Repository:** https://github.com/amruthavarshinijalla/SmartCanteen
 
-- **Frontend:** React.js
-- **Programming Language:** TypeScript
-- **Build Tool:** Vite
-- **Icons:** Lucide React
-- **Styling:** CSS
+## 📌 About the Project
+
+SmartCanteen is a web-based application designed to provide a convenient digital experience for canteen operations.
+
+It offers a modern user interface and uses React and TypeScript to create a structured and maintainable application.
+
+## ✨ Features
+
+- Modern and user-friendly interface
+- React component-based architecture
+- TypeScript for type-safe development
+- Responsive application styling
+- Fast development using Vite
+- Cloud deployment using Render
+
+## 🚀 Technologies Used
+
+- React.js
+- TypeScript
+- Vite
+- CSS
+- Lucide React
+- Git and GitHub
+- Render
 
 ## 📂 Project Structure
 
 ```text
 SmartCanteen/
 │
-├── dist/
+├── public/
 ├── src/
 │   ├── utils/
 │   ├── App.tsx
 │   ├── data.ts
 │   ├── main.tsx
 │   ├── styles.css
-│   └── types.ts
+│   ├── types.ts
+│   └── vite-env.d.ts
 │
 ├── index.html
 ├── package.json
@@ -36,63 +56,72 @@ SmartCanteen/
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
+## ⚙️ How to Run Locally
 
-### 1. Clone the repository
+### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/amruthavarshinijalla/SmartCanteen.git
 ```
 
-### 2. Navigate to the project directory
+### Step 2: Open the project folder
 
 ```bash
 cd SmartCanteen
 ```
 
-### 3. Install dependencies
+### Step 3: Install dependencies
 
 ```bash
 npm install
 ```
 
-### 4. Start the development server
+### Step 4: Start the development server
 
 ```bash
 npm run dev
 ```
 
-### 5. Open in browser
-
-Visit:
+### Step 5: Open in browser
 
 ```text
 http://localhost:5173
 ```
 
-## 🛠️ Available Commands
-
-| Command | Description |
-|---|---|
-| `npm install` | Install dependencies |
-| `npm run dev` | Start development server |
-| `npm run build` | Build production version |
-| `npm run lint` | Run ESLint checks |
-
 ## 📦 Production Build
 
-To generate an optimized production build:
+To generate the production build, run:
 
 ```bash
 npm run build
 ```
 
-The production-ready files will be generated inside the `dist/` directory.
+The production files will be generated inside the `dist` folder.
 
-## 👨‍💻 Development
+## ☁️ Deployment
 
-The project uses a component-based architecture with React and TypeScript to maintain clean, reusable, and maintainable code.
+The application is deployed using Render Static Sites.
+
+Deployment Configuration:
+
+| Setting | Value |
+|---|---|
+| Platform | Render |
+| Service Type | Static Site |
+| Branch | main |
+| Build Command | npm install && chmod +x node_modules/.bin/vite && npm run build |
+| Publish Directory | dist |
+
+The application can be automatically redeployed whenever new changes are pushed to the connected GitHub repository.
+
+## 👩‍💻 Author
+
+**Amrutha Varshini Jalla**
+
+GitHub: https://github.com/amruthavarshinijalla
 
 ---
 
-**SmartCanteen** – Making canteen experiences smarter and more convenient. 🍽️
+⭐ If you like this project, consider giving it a star!
+
+Built with React, TypeScript, and Vite.
